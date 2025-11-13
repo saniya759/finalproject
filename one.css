@@ -1,0 +1,178 @@
+.info-card {
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  transition: 0.3s ease;
+  background: #fff;
+}
+html {
+    scroll-behavior: smooth;
+  }
+.info-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+}
+.journey-section {
+  background: url('four.jpg') no-repeat center center/cover;
+  background-attachment: fixed;
+  position: relative;
+  color: white;
+}
+
+.journey-section::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0, 0, 0, 0.6); /* dark transparent overlay */
+  z-index: 0;
+}
+
+.journey-section .container {
+  position: relative;
+  z-index: 1;
+}
+
+.journey-card {
+  background: rgba(0, 0, 0, 0.6);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  border-radius: 12px;
+  text-align: left;
+  transition: 0.3s ease;
+  color: white;
+}
+
+.journey-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.4);
+}
+.services-section {
+  background-color: #f8f9fa;
+}
+
+.service-card {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.05);
+  transition: 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 6px 20px rgba(0,0,0,0.1);
+}
+
+.service-card i {
+  color: #007bff;
+}
+
+
+.join-card {
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+  padding: 25px;
+  transition: 0.4s ease;
+  color: white;
+  transform: scale(1);
+}
+
+.join-card:hover {
+  transform: scale(1.05);
+  background-color: rgba(255, 255, 255, 0.08);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.3);
+}
+
+.join-card i {
+  color: #00c6ff;
+  transition: 0.3s;
+}
+
+.join-card:hover i {
+  color: #66fcf1;
+}
+
+/* 🌊 Navy Blue Footer */
+.footer {
+  background-color: #001f4dee; /* Pure navy blue */
+  color: #ffffff;
+  border-top: 3px solid #00c6ff;
+  box-shadow: 0 -4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.footer .social-link {
+  color: #ffffff;
+  font-size: 1.4rem;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.footer .social-link:hover {
+  color: #00c6ff;
+  transform: translateY(-4px);
+}
+
+.footer .footer-link {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.footer .footer-link:hover {
+  color: #00c6ff;
+  text-decoration: underline;
+}
+
+/* Developer bar */
+.developer-bar {
+  background-color:#007bff; /* Slightly brighter navy */
+  font-size: 1rem;
+  letter-spacing: 0.5px;
+}
+/* Hero Section */
+.about-hero {
+  position: relative;
+  height: 60vh;
+  background-image: url('about.jpg'); /* Background image */
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.about-hero .overlay {
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background-color: rgba(0,0,0,0.5);
+}
+
+.about-hero .content {
+  position: relative;
+  z-index: 2;
+  color: white;
+}
+
+/* About Content */
+.about-content p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #555;
+  margin-bottom: 1rem;
+}
+
+/* Vision, Mission, Values */
+.vision-mission h3 {
+  margin-bottom: 1rem;
+}
+.vision-mission p {
+  color: #555;
+  font-size: 1.05rem;
+}
+.why-join-section .panel {
+  background-color: #000;
+  color: #fff;
+  border-radius: 10px;
+  padding: 30px;
+  margin-bottom: 30px; /* spacing between panels */
+  min-height: 200px; /* ensures uniform height */
+}
+
